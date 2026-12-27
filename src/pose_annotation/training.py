@@ -101,12 +101,18 @@ def train_and_evaluate(config: TrainConfig, verbose: int = 0) -> TrainResult:
     config = config.resolved()
     set_seeds(config.seed)
     X_train, X_test, y_train, y_test = prepare_split(config)
+    sparse = config.model == "gan"
 
-    if y_train.min() < 0 or y_train.max() >= NUM_CLASSES or y_test.max() >= NUM_CLASSES:
+    if not sparse:
+        # Keras' to_categorical indexes negative labels from the end, so the 39 images
+        # with act_id == -1 were trained as class 999 in the original notebook.
+        y_train = np.where(y_train < 0, y_train + NUM_CLASSES, y_train)
+        y_test = np.where(y_test < 0, y_test + NUM_CLASSES, y_test)
+    if min(y_train.min(), y_test.min()) < 0 or max(y_train.max(), y_test.max()) >= NUM_CLASSES:
         raise ValueError("Labels fall outside [0, 1000) after applying the label shift")
 
+
     model = build_model(config.model, X_train.shape[1])  # type: ignore[arg-type]
-    sparse = config.model == "gan"
 
     start = time.time()
     if sparse:

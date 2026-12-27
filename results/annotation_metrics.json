@@ -1,0 +1,140 @@
+{
+  "rows": 15790,
+  "paper_metrics_as_computed_in_notebook": {
+    "point_variance": 1432488.9475665276,
+    "mse": 46209.32088924282,
+    "error_rate": 0.9885370487650411,
+    "threshold_px": 50.0,
+    "columns_used": 31
+  },
+  "same_metrics_all_32_coordinates": {
+    "point_variance": 1602366.2189623415,
+    "mse": 50073.944342573166,
+    "error_rate": 0.9892336922102597,
+    "threshold_px": 50.0,
+    "columns_used": 32
+  },
+  "per_joint": {
+    "threshold_px": 50.0,
+    "joints_evaluated": 233874,
+    "per_joint_error_rate": 0.2918751122399241,
+    "median_joint_distance_px": 25.876609740038923,
+    "mean_joint_distance_px": 49.09035102453557,
+    "per_joint": [
+      {
+        "joint": "Right ankle",
+        "count": 10451,
+        "median_distance_px": 19.52017593104919,
+        "mean_distance_px": 54.34167492977473,
+        "error_rate": 0.2714572768156157
+      },
+      {
+        "joint": "Right knee",
+        "count": 12687,
+        "median_distance_px": 21.774742470021398,
+        "mean_distance_px": 52.819430884348364,
+        "error_rate": 0.2820209663435012
+      },
+      {
+        "joint": "Right hip",
+        "count": 15360,
+        "median_distance_px": 26.83246338081607,
+        "mean_distance_px": 46.810925284294996,
+        "error_rate": 0.2600911458333333
+      },
+      {
+        "joint": "Left hip",
+        "count": 15376,
+        "median_distance_px": 26.58528471878321,
+        "mean_distance_px": 47.03907982367075,
+        "error_rate": 0.25923517169614985
+      },
+      {
+        "joint": "Left knee",
+        "count": 12695,
+        "median_distance_px": 21.073709039708802,
+        "mean_distance_px": 51.41835578755619,
+        "error_rate": 0.2712879086254431
+      },
+      {
+        "joint": "Left ankle",
+        "count": 10451,
+        "median_distance_px": 18.861999315603736,
+        "mean_distance_px": 53.16218667276952,
+        "error_rate": 0.2621758683379581
+      },
+      {
+        "joint": "Pelvis",
+        "count": 15316,
+        "median_distance_px": 40.86626520727346,
+        "mean_distance_px": 58.98372176623065,
+        "error_rate": 0.39351005484460694
+      },
+      {
+        "joint": "Thorax",
+        "count": 15748,
+        "median_distance_px": 51.01731227976991,
+        "mean_distance_px": 64.59080237472595,
+        "error_rate": 0.511493522987046
+      },
+      {
+        "joint": "Upper neck",
+        "count": 15748,
+        "median_distance_px": 51.00131620448869,
+        "mean_distance_px": 65.48397686988032,
+        "error_rate": 0.5128270256540514
+      },
+      {
+        "joint": "Head top",
+        "count": 15747,
+        "median_distance_px": 65.30170254245904,
+        "mean_distance_px": 82.16022319807428,
+        "error_rate": 0.6920048263161237
+      },
+      {
+        "joint": "Right wrist",
+        "count": 15660,
+        "median_distance_px": 15.443392697950815,
+        "mean_distance_px": 40.29916587876808,
+        "error_rate": 0.1854406130268199
+      },
+      {
+        "joint": "Right elbow",
+        "count": 15738,
+        "median_distance_px": 15.739721783464777,
+        "mean_distance_px": 36.25453385364726,
+        "error_rate": 0.16711144999364597
+      },
+      {
+        "joint": "Right shoulder",
+        "count": 15771,
+        "median_distance_px": 14.420957719960024,
+        "mean_distance_px": 29.27416520784547,
+        "error_rate": 0.10798300678460465
+      },
+      {
+        "joint": "Left shoulder",
+        "count": 15763,
+        "median_distance_px": 13.44897181596822,
+        "mean_distance_px": 29.04721051549811,
+        "error_rate": 0.1065786969485504
+      },
+      {
+        "joint": "Left elbow",
+        "count": 15728,
+        "median_distance_px": 15.086902034694994,
+        "mean_distance_px": 36.86045242783645,
+        "error_rate": 0.17293997965412003
+      },
+      {
+        "joint": "Left wrist",
+        "count": 15635,
+        "median_distance_px": 15.478724838892546,
+        "mean_distance_px": 41.30001157122378,
+        "error_rate": 0.1912376079309242
+      }
+    ]
+  },
+  "manual_joints_unannotated": 18766,
+  "rows_with_unannotated_joint": 5747
+}
