@@ -1,0 +1,3 @@
+# Optional: only needed to regenerate MediaPipe annotations from raw MPII images
+mediapipe>=0.10
+opencv-python>=4.8

@@ -1,0 +1,34 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Raw MPII download (large; see README for how to obtain it)
+data/raw/
+images/
+MATLAB_DRIVE/
+*.tar.gz
+*.mat
+*.npz
+
+# Trained model weights
+*.keras
+*.h5
+models/
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Test caches
+.pytest_cache/
