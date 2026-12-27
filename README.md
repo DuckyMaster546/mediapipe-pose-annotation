@@ -99,4 +99,4 @@ tests/                 pytest suite
 
 ## License
 
-Code is released under the [MIT License](LICENSE). The MPII data remains under the MPII dataset's own terms.
+Code is released under the [Apache License 2.0](LICENSE). The MPII data remains under the MPII dataset's own terms.
